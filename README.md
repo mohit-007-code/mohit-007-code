@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./hero.svg" width="100%" alt="Hi, I'm Mohit. Machine Learning, Deep Learning, Generative AI, Agentic AI" />
+<img src="./hero (1).svg" width="100%" alt="Hi, I'm Mohit. Machine Learning, Deep Learning, Generative AI, Agentic AI" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohit-a7643b291)
 [![Email](https://img.shields.io/badge/Email-6F4E37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohitinbox07@gmail.com)
