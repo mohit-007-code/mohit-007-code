@@ -1,18 +1,18 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Mohit. Machine Learning, Deep Learning, Generative AI, Agentic AI" />
+<img src="./hero.svg" width="100%" alt="Hi, I'm Mohit. Machine Learning, Deep Learning, Generative AI, Agentic AI" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohit-a7643b291)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohitinbox07@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.0h.it)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohit-a7643b291)
+[![Email](https://img.shields.io/badge/Email-6F4E37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohitinbox07@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-6F4E37?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.0h.it)
 
-![Profile views](https://komarev.com/ghpvc/?username=mohit-007-code&label=Profile+views&color=36BCF7&style=flat-square)
+![Profile views](https://komarev.com/ghpvc/?username=mohit-007-code&label=Profile+views&color=6F4E37&style=flat-square)
 
 **[🙋 About](#about)** &nbsp;•&nbsp; **[🧊 3D Core](#core)** &nbsp;•&nbsp; **[🤖 Agents](#agents)** &nbsp;•&nbsp; **[🛠️ Stack](#stack)** &nbsp;•&nbsp; **[📊 Stats](#stats)** &nbsp;•&nbsp; **[🎮 Play](#play)**
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="about"></a>
 
@@ -31,9 +31,9 @@ class Mohit:
 Mohit().say_hi()
 ```
 
-<img src="./assets/cards.svg" width="100%" alt="Machine Learning, Deep Learning, Generative AI and Agentic AI skill cards" />
+<img src="./cards.svg" width="100%" alt="Machine Learning, Deep Learning, Generative AI and Agentic AI skill cards" />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="core"></a>
 
@@ -470,13 +470,13 @@ endsolid ai_core
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="agents"></a>
 
 ## 🤖 How My Agents Think
 
-<img src="./assets/agent.svg" width="100%" alt="Animated agent loop: goal, plan, act, observe" />
+<img src="./agent.svg" width="100%" alt="Animated agent loop: goal, plan, act, observe" />
 
 <details>
 <summary><b>✨ Generative AI spellbook</b></summary>
@@ -488,6 +488,7 @@ endsolid ai_core
 - 🔎 Embeddings and semantic search
 
 ```mermaid
+%%{{init: {'theme':'base','themeVariables':{'primaryColor':'#F5EBDD','primaryTextColor':'#4A2C1D','primaryBorderColor':'#6F4E37','lineColor':'#A0673C'}}}}%%
 flowchart LR
     Q([❓ Question]) --> R[🔎 Retrieve] --> C[📚 Context] --> L[🧠 LLM] --> A([✨ Answer])
 ```
@@ -504,6 +505,7 @@ flowchart LR
 - 👥 Multi-agent workflows
 
 ```mermaid
+%%{{init: {'theme':'base','themeVariables':{'primaryColor':'#F5EBDD','primaryTextColor':'#4A2C1D','primaryBorderColor':'#6F4E37','lineColor':'#A0673C'}}}}%%
 flowchart LR
     G([🎯 Goal]) --> P[🧠 Plan] --> T[🛠️ Use tools] --> O[👀 Observe] --> D{Done?}
     D -- No --> P
@@ -512,32 +514,49 @@ flowchart LR
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="stack"></a>
 
 ## 🛠️ AI Stack in Orbit
 
-<img src="./assets/orbit.svg" width="100%" alt="Python, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib, MLflow and Git orbiting an AI core" />
+<img src="./orbit.svg" width="100%" alt="Python, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib, MLflow, Git, FastAPI, LangChain, LangGraph and Google ADK orbiting an AI core" />
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-5C3A21?style=for-the-badge&logo=python&logoColor=F5EBDD)
+![PyTorch](https://img.shields.io/badge/PyTorch-5C3A21?style=for-the-badge&logo=pytorch&logoColor=F5EBDD)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-5C3A21?style=for-the-badge&logo=tensorflow&logoColor=F5EBDD)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-5C3A21?style=for-the-badge&logo=scikitlearn&logoColor=F5EBDD)
+![NumPy](https://img.shields.io/badge/NumPy-5C3A21?style=for-the-badge&logo=numpy&logoColor=F5EBDD)
+![Pandas](https://img.shields.io/badge/Pandas-5C3A21?style=for-the-badge&logo=pandas&logoColor=F5EBDD)
+![MLflow](https://img.shields.io/badge/MLflow-5C3A21?style=for-the-badge&logo=mlflow&logoColor=F5EBDD)
+![FastAPI](https://img.shields.io/badge/FastAPI-5C3A21?style=for-the-badge&logo=fastapi&logoColor=F5EBDD)
+![LangChain](https://img.shields.io/badge/LangChain-5C3A21?style=for-the-badge&logo=langchain&logoColor=F5EBDD)
+![LangGraph](https://img.shields.io/badge/LangGraph-5C3A21?style=for-the-badge&logo=langgraph&logoColor=F5EBDD)
+![Google ADK](https://img.shields.io/badge/Google_ADK-5C3A21?style=for-the-badge&logo=google&logoColor=F5EBDD)
+![Git](https://img.shields.io/badge/Git-5C3A21?style=for-the-badge&logo=git&logoColor=F5EBDD)
+
+</div>
+
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="stats"></a>
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohit-007-code&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://nirzak-streak-stats.vercel.app/?user=mohit-007-code&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohit-007-code&bg_color=F5EBDD&title_color=4A2C1D&text_color=5C3A21&icon_color=A0673C&ring_color=A0673C&hide_border=true&include_all_commits=true&show_icons=true" alt="GitHub stats" />
+  <img height="170" src="https://nirzak-streak-stats.vercel.app/?user=mohit-007-code&background=F5EBDD&stroke=B08D57&ring=6F4E37&fire=A0673C&currStreakNum=4A2C1D&sideNums=4A2C1D&currStreakLabel=6F4E37&sideLabels=5C3A21&dates=8B5E3C&hide_border=true" alt="GitHub streak" />
 </div>
 
 <details>
 <summary><b>📉 Activity graph</b></summary>
 <br/>
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohit-007-code&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=mohit-007-code&bg_color=F5EBDD&color=4A2C1D&line=6F4E37&point=A0673C&area_color=B08D57&hide_border=true&area=true" width="100%" alt="Activity graph" />
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
 
 <a name="play"></a>
 
@@ -562,9 +581,9 @@ flowchart LR
 
 <br/>
 
-[![Ask me about AI](https://img.shields.io/badge/❓_Ask_me_about_AI-36BCF7?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Question%3A+&body=Hi+Mohit%2C+I+wanted+to+ask...)
-[![Sign my guestbook](https://img.shields.io/badge/✍️_Sign_my_guestbook-2EA44F?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Guestbook%3A+Hello!&body=Leave+a+message+here+👋)
-[![Collaborate](https://img.shields.io/badge/🤝_Let's_collaborate-8957E5?style=for-the-badge)](mailto:mohitinbox07@gmail.com?subject=Collaboration%20idea)
+[![Ask me about AI](https://img.shields.io/badge/❓_Ask_me_about_AI-6F4E37?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Question%3A+&body=Hi+Mohit%2C+I+wanted+to+ask...)
+[![Sign my guestbook](https://img.shields.io/badge/✍️_Sign_my_guestbook-6F4E37?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Guestbook%3A+Hello!&body=Leave+a+message+here+👋)
+[![Collaborate](https://img.shields.io/badge/🤝_Let's_collaborate-6F4E37?style=for-the-badge)](mailto:mohitinbox07@gmail.com?subject=Collaboration%20idea)
 
 ## 🐍 The snake eats my contributions
 
@@ -575,4 +594,4 @@ flowchart LR
 </picture>
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="" />
+<img src="./divider.svg" width="100%" alt="" />
