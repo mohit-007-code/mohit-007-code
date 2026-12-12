@@ -1,26 +1,18 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Hi%2C%20I'm%20Mohit&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Machine%20Learning%20%7C%20Gen%20AI%20%7C%20Agentic%20AI&descAlignY=60&descSize=18" width="100%" alt="Hi, I'm Mohit" />
+<img src="./assets/hero.svg" width="100%" alt="Hi, I'm Mohit. Machine Learning, Deep Learning, Generative AI, Agentic AI" />
 
-<a href="https://github.com/mohit-007-code">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Exploring+Generative+AI+%E2%9C%A8;Building+with+Agentic+AI+%F0%9F%A4%96;Machine+Learning+with+PyTorch+and+TensorFlow+%F0%9F%A7%A0;Creating+web+apps+with+Django+%F0%9F%8C%90" alt="Typing animation" />
-</a>
-
-<br/>
-
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.0h.it)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mohit-a7643b291)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohitinbox07@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/m.0h.it)
 
 ![Profile views](https://komarev.com/ghpvc/?username=mohit-007-code&label=Profile+views&color=36BCF7&style=flat-square)
 
-<br/>
-
-**[🙋 About](#about)** &nbsp;•&nbsp; **[🤖 Gen AI](#genai)** &nbsp;•&nbsp; **[💻 Stack](#stack)** &nbsp;•&nbsp; **[📊 Stats](#stats)** &nbsp;•&nbsp; **[🎮 Play](#play)**
+**[🙋 About](#about)** &nbsp;•&nbsp; **[🧊 3D Core](#core)** &nbsp;•&nbsp; **[🤖 Agents](#agents)** &nbsp;•&nbsp; **[🛠️ Stack](#stack)** &nbsp;•&nbsp; **[📊 Stats](#stats)** &nbsp;•&nbsp; **[🎮 Play](#play)**
 
 </div>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <a name="about"></a>
 
@@ -29,24 +21,465 @@
 ```python
 class Mohit:
     def __init__(self):
-        self.languages = ["Python", "SQL"]
-        self.focus     = ["Machine Learning", "Generative AI", "Agentic AI"]
-        self.web       = ["Django"]
+        self.language = "Python"
+        self.focus    = ["Machine Learning", "Deep Learning",
+                         "Generative AI", "Agentic AI"]
 
     def say_hi(self):
-        print("Thanks for dropping by. Let's build something together!")
+        print("Thanks for dropping by. Let's build something intelligent!")
 
 Mohit().say_hi()
 ```
 
----
+<img src="./assets/cards.svg" width="100%" alt="Machine Learning, Deep Learning, Generative AI and Agentic AI skill cards" />
 
-<a name="genai"></a>
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-## 🤖 Gen AI and Agentic AI
+<a name="core"></a>
+
+## 🧊 Summon the AI Core
 
 <details>
-<summary><b>✨ Generative AI: click to expand</b></summary>
+<summary><b>🔮 Click to open the portal, then drag to rotate in 3D</b></summary>
+<br/>
+
+```stl
+solid ai_core
+facet normal 0.470 -0.882 -0.047
+ outer loop
+  vertex 0.00 -5.26 -8.51
+  vertex -5.26 -8.51 0.00
+  vertex -10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal -0.882 -0.047 0.470
+ outer loop
+  vertex -5.26 -8.51 0.00
+  vertex -8.51 0.00 -5.26
+  vertex -10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal -0.047 0.470 -0.882
+ outer loop
+  vertex -8.51 0.00 -5.26
+  vertex 0.00 -5.26 -8.51
+  vertex -10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal -0.835 -0.075 -0.545
+ outer loop
+  vertex 0.00 -5.26 -8.51
+  vertex 0.00 -17.75 -6.78
+  vertex -5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal -0.000 -0.591 0.806
+ outer loop
+  vertex -5.26 -8.51 0.00
+  vertex 0.00 -17.75 -6.78
+  vertex 5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal 0.835 -0.075 -0.545
+ outer loop
+  vertex 5.26 -8.51 0.00
+  vertex 0.00 -17.75 -6.78
+  vertex 0.00 -5.26 -8.51
+ endloop
+endfacet
+facet normal -0.545 -0.835 -0.075
+ outer loop
+  vertex 0.00 -5.26 -8.51
+  vertex -8.51 0.00 -5.26
+  vertex -6.78 0.00 -17.75
+ endloop
+endfacet
+facet normal -0.545 0.835 -0.075
+ outer loop
+  vertex -8.51 0.00 -5.26
+  vertex 0.00 5.26 -8.51
+  vertex -6.78 0.00 -17.75
+ endloop
+endfacet
+facet normal 0.806 0.000 -0.591
+ outer loop
+  vertex 0.00 5.26 -8.51
+  vertex 0.00 -5.26 -8.51
+  vertex -6.78 0.00 -17.75
+ endloop
+endfacet
+facet normal 0.545 -0.835 -0.075
+ outer loop
+  vertex 0.00 -5.26 -8.51
+  vertex 6.78 0.00 -17.75
+  vertex 8.51 0.00 -5.26
+ endloop
+endfacet
+facet normal 0.545 0.835 -0.075
+ outer loop
+  vertex 8.51 0.00 -5.26
+  vertex 6.78 0.00 -17.75
+  vertex 0.00 5.26 -8.51
+ endloop
+endfacet
+facet normal -0.806 -0.000 -0.591
+ outer loop
+  vertex 0.00 5.26 -8.51
+  vertex 6.78 0.00 -17.75
+  vertex 0.00 -5.26 -8.51
+ endloop
+endfacet
+facet normal 0.047 0.470 -0.882
+ outer loop
+  vertex 0.00 -5.26 -8.51
+  vertex 8.51 0.00 -5.26
+  vertex 10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal 0.882 -0.047 0.470
+ outer loop
+  vertex 8.51 0.00 -5.26
+  vertex 5.26 -8.51 0.00
+  vertex 10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal -0.470 -0.882 -0.047
+ outer loop
+  vertex 5.26 -8.51 0.00
+  vertex 0.00 -5.26 -8.51
+  vertex 10.97 -10.97 -10.97
+ endloop
+endfacet
+facet normal -0.075 -0.545 -0.835
+ outer loop
+  vertex -5.26 -8.51 0.00
+  vertex -17.75 -6.78 0.00
+  vertex -8.51 0.00 -5.26
+ endloop
+endfacet
+facet normal -0.591 0.806 -0.000
+ outer loop
+  vertex -8.51 0.00 -5.26
+  vertex -17.75 -6.78 0.00
+  vertex -8.51 0.00 5.26
+ endloop
+endfacet
+facet normal -0.075 -0.545 0.835
+ outer loop
+  vertex -8.51 0.00 5.26
+  vertex -17.75 -6.78 0.00
+  vertex -5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal -0.835 -0.075 0.545
+ outer loop
+  vertex -5.26 -8.51 0.00
+  vertex 0.00 -17.75 6.78
+  vertex 0.00 -5.26 8.51
+ endloop
+endfacet
+facet normal 0.835 -0.075 0.545
+ outer loop
+  vertex 0.00 -5.26 8.51
+  vertex 0.00 -17.75 6.78
+  vertex 5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal -0.000 -0.591 -0.806
+ outer loop
+  vertex 5.26 -8.51 0.00
+  vertex 0.00 -17.75 6.78
+  vertex -5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal 0.470 -0.882 0.047
+ outer loop
+  vertex -5.26 -8.51 0.00
+  vertex 0.00 -5.26 8.51
+  vertex -10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal -0.047 0.470 0.882
+ outer loop
+  vertex 0.00 -5.26 8.51
+  vertex -8.51 0.00 5.26
+  vertex -10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal -0.882 -0.047 -0.470
+ outer loop
+  vertex -8.51 0.00 5.26
+  vertex -5.26 -8.51 0.00
+  vertex -10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal -0.882 0.047 0.470
+ outer loop
+  vertex -8.51 0.00 -5.26
+  vertex -5.26 8.51 0.00
+  vertex -10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal 0.470 0.882 -0.047
+ outer loop
+  vertex -5.26 8.51 0.00
+  vertex 0.00 5.26 -8.51
+  vertex -10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal -0.047 -0.470 -0.882
+ outer loop
+  vertex 0.00 5.26 -8.51
+  vertex -8.51 0.00 -5.26
+  vertex -10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal -0.075 0.545 -0.835
+ outer loop
+  vertex -8.51 0.00 -5.26
+  vertex -17.75 6.78 0.00
+  vertex -5.26 8.51 0.00
+ endloop
+endfacet
+facet normal -0.075 0.545 0.835
+ outer loop
+  vertex -5.26 8.51 0.00
+  vertex -17.75 6.78 0.00
+  vertex -8.51 0.00 5.26
+ endloop
+endfacet
+facet normal -0.591 -0.806 -0.000
+ outer loop
+  vertex -8.51 0.00 5.26
+  vertex -17.75 6.78 0.00
+  vertex -8.51 0.00 -5.26
+ endloop
+endfacet
+facet normal -0.470 -0.882 0.047
+ outer loop
+  vertex 0.00 -5.26 8.51
+  vertex 5.26 -8.51 0.00
+  vertex 10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal 0.882 -0.047 -0.470
+ outer loop
+  vertex 5.26 -8.51 0.00
+  vertex 8.51 0.00 5.26
+  vertex 10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal 0.047 0.470 0.882
+ outer loop
+  vertex 8.51 0.00 5.26
+  vertex 0.00 -5.26 8.51
+  vertex 10.97 -10.97 10.97
+ endloop
+endfacet
+facet normal -0.545 -0.835 0.075
+ outer loop
+  vertex 0.00 -5.26 8.51
+  vertex -6.78 0.00 17.75
+  vertex -8.51 0.00 5.26
+ endloop
+endfacet
+facet normal -0.545 0.835 0.075
+ outer loop
+  vertex -8.51 0.00 5.26
+  vertex -6.78 0.00 17.75
+  vertex 0.00 5.26 8.51
+ endloop
+endfacet
+facet normal 0.806 0.000 0.591
+ outer loop
+  vertex 0.00 5.26 8.51
+  vertex -6.78 0.00 17.75
+  vertex 0.00 -5.26 8.51
+ endloop
+endfacet
+facet normal -0.806 -0.000 0.591
+ outer loop
+  vertex 0.00 -5.26 8.51
+  vertex 6.78 0.00 17.75
+  vertex 0.00 5.26 8.51
+ endloop
+endfacet
+facet normal 0.545 0.835 0.075
+ outer loop
+  vertex 0.00 5.26 8.51
+  vertex 6.78 0.00 17.75
+  vertex 8.51 0.00 5.26
+ endloop
+endfacet
+facet normal 0.545 -0.835 0.075
+ outer loop
+  vertex 8.51 0.00 5.26
+  vertex 6.78 0.00 17.75
+  vertex 0.00 -5.26 8.51
+ endloop
+endfacet
+facet normal -0.835 0.075 -0.545
+ outer loop
+  vertex -5.26 8.51 0.00
+  vertex 0.00 17.75 -6.78
+  vertex 0.00 5.26 -8.51
+ endloop
+endfacet
+facet normal 0.835 0.075 -0.545
+ outer loop
+  vertex 0.00 5.26 -8.51
+  vertex 0.00 17.75 -6.78
+  vertex 5.26 8.51 0.00
+ endloop
+endfacet
+facet normal 0.000 0.591 0.806
+ outer loop
+  vertex 5.26 8.51 0.00
+  vertex 0.00 17.75 -6.78
+  vertex -5.26 8.51 0.00
+ endloop
+endfacet
+facet normal -0.882 0.047 -0.470
+ outer loop
+  vertex -5.26 8.51 0.00
+  vertex -8.51 0.00 5.26
+  vertex -10.97 10.97 10.97
+ endloop
+endfacet
+facet normal -0.047 -0.470 0.882
+ outer loop
+  vertex -8.51 0.00 5.26
+  vertex 0.00 5.26 8.51
+  vertex -10.97 10.97 10.97
+ endloop
+endfacet
+facet normal 0.470 0.882 0.047
+ outer loop
+  vertex 0.00 5.26 8.51
+  vertex -5.26 8.51 0.00
+  vertex -10.97 10.97 10.97
+ endloop
+endfacet
+facet normal -0.835 0.075 0.545
+ outer loop
+  vertex -5.26 8.51 0.00
+  vertex 0.00 5.26 8.51
+  vertex 0.00 17.75 6.78
+ endloop
+endfacet
+facet normal 0.835 0.075 0.545
+ outer loop
+  vertex 0.00 5.26 8.51
+  vertex 5.26 8.51 0.00
+  vertex 0.00 17.75 6.78
+ endloop
+endfacet
+facet normal 0.000 0.591 -0.806
+ outer loop
+  vertex 5.26 8.51 0.00
+  vertex -5.26 8.51 0.00
+  vertex 0.00 17.75 6.78
+ endloop
+endfacet
+facet normal 0.047 -0.470 -0.882
+ outer loop
+  vertex 8.51 0.00 -5.26
+  vertex 0.00 5.26 -8.51
+  vertex 10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal -0.470 0.882 -0.047
+ outer loop
+  vertex 0.00 5.26 -8.51
+  vertex 5.26 8.51 0.00
+  vertex 10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal 0.882 0.047 0.470
+ outer loop
+  vertex 5.26 8.51 0.00
+  vertex 8.51 0.00 -5.26
+  vertex 10.97 10.97 -10.97
+ endloop
+endfacet
+facet normal 0.075 -0.545 -0.835
+ outer loop
+  vertex 8.51 0.00 -5.26
+  vertex 17.75 -6.78 0.00
+  vertex 5.26 -8.51 0.00
+ endloop
+endfacet
+facet normal 0.075 -0.545 0.835
+ outer loop
+  vertex 5.26 -8.51 0.00
+  vertex 17.75 -6.78 0.00
+  vertex 8.51 0.00 5.26
+ endloop
+endfacet
+facet normal 0.591 0.806 0.000
+ outer loop
+  vertex 8.51 0.00 5.26
+  vertex 17.75 -6.78 0.00
+  vertex 8.51 0.00 -5.26
+ endloop
+endfacet
+facet normal 0.075 0.545 -0.835
+ outer loop
+  vertex 8.51 0.00 -5.26
+  vertex 5.26 8.51 0.00
+  vertex 17.75 6.78 0.00
+ endloop
+endfacet
+facet normal 0.075 0.545 0.835
+ outer loop
+  vertex 5.26 8.51 0.00
+  vertex 8.51 0.00 5.26
+  vertex 17.75 6.78 0.00
+ endloop
+endfacet
+facet normal 0.591 -0.806 0.000
+ outer loop
+  vertex 8.51 0.00 5.26
+  vertex 8.51 0.00 -5.26
+  vertex 17.75 6.78 0.00
+ endloop
+endfacet
+facet normal -0.470 0.882 0.047
+ outer loop
+  vertex 0.00 5.26 8.51
+  vertex 10.97 10.97 10.97
+  vertex 5.26 8.51 0.00
+ endloop
+endfacet
+facet normal 0.882 0.047 -0.470
+ outer loop
+  vertex 5.26 8.51 0.00
+  vertex 10.97 10.97 10.97
+  vertex 8.51 0.00 5.26
+ endloop
+endfacet
+facet normal 0.047 -0.470 0.882
+ outer loop
+  vertex 8.51 0.00 5.26
+  vertex 10.97 10.97 10.97
+  vertex 0.00 5.26 8.51
+ endloop
+endfacet
+endsolid ai_core
+```
+
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+<a name="agents"></a>
+
+## 🤖 How My Agents Think
+
+<img src="./assets/agent.svg" width="100%" alt="Animated agent loop: goal, plan, act, observe" />
+
+<details>
+<summary><b>✨ Generative AI spellbook</b></summary>
 <br/>
 
 - 🧠 Large Language Models (LLMs)
@@ -54,10 +487,15 @@ Mohit().say_hi()
 - 📚 Retrieval-Augmented Generation (RAG)
 - 🔎 Embeddings and semantic search
 
+```mermaid
+flowchart LR
+    Q([❓ Question]) --> R[🔎 Retrieve] --> C[📚 Context] --> L[🧠 LLM] --> A([✨ Answer])
+```
+
 </details>
 
 <details>
-<summary><b>🦾 Agentic AI: click to expand</b></summary>
+<summary><b>🦾 Agentic AI spellbook</b></summary>
 <br/>
 
 - 🛠️ Tool and function calling
@@ -65,70 +503,33 @@ Mohit().say_hi()
 - 💾 Agent memory
 - 👥 Multi-agent workflows
 
-</details>
-
-### 🔁 How an AI agent works
-
 ```mermaid
 flowchart LR
-    A([🎯 Goal]) --> B[🧠 Plan]
-    B --> C[🛠️ Use tools]
-    C --> D[👀 Observe]
-    D --> E{Done?}
-    E -- No --> B
-    E -- Yes --> F([✅ Result])
+    G([🎯 Goal]) --> P[🧠 Plan] --> T[🛠️ Use tools] --> O[👀 Observe] --> D{Done?}
+    D -- No --> P
+    D -- Yes --> F([✅ Result])
 ```
 
----
+</details>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <a name="stack"></a>
 
-## 💻 Tech Stack
+## 🛠️ AI Stack in Orbit
 
-<div align="center">
+<img src="./assets/orbit.svg" width="100%" alt="Python, PyTorch, TensorFlow, scikit-learn, NumPy, Pandas, Matplotlib, MLflow and Git orbiting an AI core" />
 
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,django,mysql,git,github&perline=8" alt="Tech stack icons" />
-
-</div>
-
-<details>
-<summary><b>🔍 Click to see the full toolkit</b></summary>
-<br/>
-
-| Area | Tools |
-|---|---|
-| 🐍 Language | Python |
-| 📊 Data and visualisation | NumPy, Pandas, Matplotlib |
-| 🤖 Machine learning | scikit-learn, PyTorch, TensorFlow |
-| ⚙️ MLOps | MLflow |
-| 🌐 Web | Django |
-| 🗄️ Database | MySQL |
-| 🔧 Version control | Git |
-
-</details>
-
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <a name="stats"></a>
 
 ## 📊 GitHub Stats
 
-<details open>
-<summary><b>📈 Overview</b></summary>
-<br/>
 <div align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=mohit-007-code&theme=tokyonight&hide_border=true&include_all_commits=true&show_icons=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mohit-007-code&theme=tokyonight&hide_border=true&layout=compact" alt="Top languages" />
+  <img height="170" src="https://nirzak-streak-stats.vercel.app/?user=mohit-007-code&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </div>
-</details>
-
-<details>
-<summary><b>🔥 Contribution streak</b></summary>
-<br/>
-<div align="center">
-  <img src="https://nirzak-streak-stats.vercel.app/?user=mohit-007-code&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-</details>
 
 <details>
 <summary><b>📉 Activity graph</b></summary>
@@ -136,19 +537,17 @@ flowchart LR
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=mohit-007-code&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph" />
 </details>
 
----
+<img src="./assets/divider.svg" width="100%" alt="" />
 
 <a name="play"></a>
 
 ## 🎮 Play and Connect
 
-### 🧩 Quick AI quiz
-
-**What does RAG add to a language model?**
+### 🧩 What does RAG add to a language model?
 
 <details>
 <summary>🅰️ A bigger model</summary>
-<br/>❌ Not quite. RAG leaves the model's size unchanged. Try another!
+<br/>❌ Not quite. RAG leaves the model's size unchanged.
 </details>
 
 <details>
@@ -158,18 +557,16 @@ flowchart LR
 
 <details>
 <summary>🅲 A faster GPU</summary>
-<br/>❌ Nice wish, but no. Try another!
+<br/>❌ Nice wish, but no.
 </details>
 
-### 💬 Talk to me
+<br/>
 
-[![Ask me anything](https://img.shields.io/badge/❓_Ask_me_anything-36BCF7?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Question%3A+&body=Hi+Mohit%2C+I+wanted+to+ask...)
+[![Ask me about AI](https://img.shields.io/badge/❓_Ask_me_about_AI-36BCF7?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Question%3A+&body=Hi+Mohit%2C+I+wanted+to+ask...)
 [![Sign my guestbook](https://img.shields.io/badge/✍️_Sign_my_guestbook-2EA44F?style=for-the-badge)](https://github.com/mohit-007-code/mohit-007-code/issues/new?title=Guestbook%3A+Hello!&body=Leave+a+message+here+👋)
 [![Collaborate](https://img.shields.io/badge/🤝_Let's_collaborate-8957E5?style=for-the-badge)](mailto:mohitinbox07@gmail.com?subject=Collaboration%20idea)
 
----
-
-## 🐍 Watch the snake eat my contributions
+## 🐍 The snake eats my contributions
 
 <div align="center">
 <picture>
@@ -178,15 +575,4 @@ flowchart LR
 </picture>
 </div>
 
-<!--
-## 🚀 Featured Projects
-Replace REPO_NAME with your repository, then remove these comment markers.
-
-[![Project](https://github-readme-stats.vercel.app/api/pin/?username=mohit-007-code&repo=REPO_NAME&theme=tokyonight&hide_border=true)](https://github.com/mohit-007-code/REPO_NAME)
--->
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C5364,50:203A43,100:0F2027&height=120&section=footer" width="100%" alt="" />
-
-</div>
+<img src="./assets/divider.svg" width="100%" alt="" />
