@@ -65,6 +65,10 @@ I work with **Python** across machine learning, deep learning, generative AI and
 
 <img src="./divider.svg" width="100%" alt="" />
 
+
+
+
+
 ## 📫 Let's Connect
 
 <div align="center">
